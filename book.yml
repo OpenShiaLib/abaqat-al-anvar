@@ -1,0 +1,20 @@
+slug: abaqat-al-anvar
+source_id: 8275
+source_key: "8275-fa-abaghat-al-anvar-fi-imamat-alaemeh-al-athar-koli"
+title:
+  original: "عبقات الانوار في امامه الائمه الاطهار"
+  en: "Abaqat al-Anvar"
+author:
+  original: "حامدحسین موسوی نیشابوری هندی لكهنوی"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
