@@ -1,0 +1,146 @@
+{
+ "schema": "eshia.content/v1",
+ "slug": "abaqat-al-anvar",
+ "language": "fa",
+ "direction": "rtl",
+ "source_language": "fa",
+ "source_files": [
+  "8275-fa-abaghat-al-anvar-fi-imamat-alaemeh-al-athar-koli.epub"
+ ],
+ "stats": {
+  "files": 11183,
+  "blocks": 75324,
+  "pages": 11142,
+  "footnotes": 7375,
+  "images": 0,
+  "unresolved_anchors": 23,
+  "volumes": 1
+ },
+ "sharded": true,
+ "parts": [
+  {
+   "file": "parts/000.json",
+   "part": 0,
+   "volume": 1,
+   "chapters": 13,
+   "blocks": 13186,
+   "bytes": 3777238,
+   "first": "ch-001",
+   "last": "ch-013"
+  },
+  {
+   "file": "parts/001.json",
+   "part": 1,
+   "volume": 1,
+   "chapters": 6,
+   "blocks": 10721,
+   "bytes": 3466599,
+   "first": "ch-014",
+   "last": "ch-019"
+  },
+  {
+   "file": "parts/002.json",
+   "part": 2,
+   "volume": 1,
+   "chapters": 4,
+   "blocks": 9378,
+   "bytes": 2611733,
+   "first": "ch-020",
+   "last": "ch-023"
+  },
+  {
+   "file": "parts/003.json",
+   "part": 3,
+   "volume": 1,
+   "chapters": 1,
+   "blocks": 5974,
+   "bytes": 1766446,
+   "first": "ch-024",
+   "last": "ch-024"
+  },
+  {
+   "file": "parts/004.json",
+   "part": 4,
+   "volume": 1,
+   "chapters": 1,
+   "blocks": 3180,
+   "bytes": 2812516,
+   "first": "ch-025",
+   "last": "ch-025"
+  },
+  {
+   "file": "parts/005.json",
+   "part": 5,
+   "volume": 1,
+   "chapters": 1,
+   "blocks": 2069,
+   "bytes": 2043720,
+   "first": "ch-026",
+   "last": "ch-026"
+  },
+  {
+   "file": "parts/006.json",
+   "part": 6,
+   "volume": 1,
+   "chapters": 1,
+   "blocks": 3040,
+   "bytes": 3456144,
+   "first": "ch-027",
+   "last": "ch-027"
+  },
+  {
+   "file": "parts/007.json",
+   "part": 7,
+   "volume": 1,
+   "chapters": 1,
+   "blocks": 4050,
+   "bytes": 3183725,
+   "first": "ch-028",
+   "last": "ch-028"
+  },
+  {
+   "file": "parts/008.json",
+   "part": 8,
+   "volume": 1,
+   "chapters": 2,
+   "blocks": 4296,
+   "bytes": 4208071,
+   "first": "ch-029",
+   "last": "ch-030"
+  },
+  {
+   "file": "parts/009.json",
+   "part": 9,
+   "volume": 1,
+   "chapters": 2,
+   "blocks": 6150,
+   "bytes": 3640327,
+   "first": "ch-031",
+   "last": "ch-032"
+  },
+  {
+   "file": "parts/010.json",
+   "part": 10,
+   "volume": 1,
+   "chapters": 3,
+   "blocks": 9431,
+   "bytes": 3922968,
+   "first": "ch-033",
+   "last": "ch-035"
+  },
+  {
+   "file": "parts/011.json",
+   "part": 11,
+   "volume": 1,
+   "chapters": 7,
+   "blocks": 3849,
+   "bytes": 1926485,
+   "first": "ch-036",
+   "last": "ch-042"
+  }
+ ],
+ "totals": {
+  "chapters": 42,
+  "blocks": 75324
+ }
+}
